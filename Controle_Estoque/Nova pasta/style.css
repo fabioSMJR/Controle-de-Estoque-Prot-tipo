@@ -1,0 +1,10 @@
+body{
+    text-align: center;
+    background-image: url("imagens/Paisagem Sertaneja com Bandeirinhas.png");
+    background-size: auto 962%;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+h1{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
